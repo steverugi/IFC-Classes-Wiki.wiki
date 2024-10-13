@@ -9,10 +9,15 @@ The `IfcWall` is a commonly used element in building models. It represents verti
 ## Attributes
 | Attribute | Description |
 |-----------|-------------|
-| GlobalId  | Unique identifier for the wall. |
-| OwnerHistory | Information about the ownership history of the element. |
-| Name      | Name given to the wall (if any). |
-| Description | Additional information about the wall. |
+|GlobalId  | Unique identifier for the wall. |
+|OwnerHistory | Information about the ownership history of the element. |
+|Name      | Name given to the wall. |
+|ObjectType| It holds the user defined type, if the attribute PredefinedType (see below) is set to USERDEFINED |
+|ObjectPlacement| ... |
+|Representation| ... |
+|Tag| The tag (or label) identifier at the particular instance of a product, e.g. the serial number, or the position number. It is the identifier at the occurrence level. |
+| PredefinedType| See Predefined Types below |
+
 
 ## **Predefined Types**: 
 | Type| Description |
@@ -27,9 +32,9 @@ The `IfcWall` is a commonly used element in building models. It represents verti
 |SOLIDWALL| A massive wall construction for the wall core being the single layer or having multiple layers attached. Such walls are often masonry or concrete walls (both cast in-situ or precast) that are load bearing and fire protecting.|
 |WAVEWALL| Protective wall or screen to block overtopping and impact of waves across a breakwater.|
 
-## Relationships
-- **Contained In**: IfcBuildingStorey
-- **Supports**: IfcCovering, IfcOpeningElement
+## Useful Property Sets:
+- **Pset_WallCommon**: [link](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/Pset_WallCommon.htm)
+- **Qto_WallBaseQuantities**: [link](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/Qto_WallBaseQuantities.htm)
 
 ## Example Use Case
 A typical use case for `IfcWall` would be in designing the interior and exterior walls of a residential or commercial building.
