@@ -1,5 +1,9 @@
 # 6.1.3.41 IfcWall
 
+> **Disclaimer:**  
+> This content is my personal interpretation of IFC documentation, with no affiliation to buildingSMART.
+
+
 ## Overview
 The `IfcWall` is a commonly used element in building models. It represents vertical construction elements which define spaces and are part of the structure.
 
