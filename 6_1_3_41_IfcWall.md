@@ -41,3 +41,6 @@ A typical use case for `IfcWall` would be in designing the interior and exterior
 
 
 [Official IFC Documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcWall.htm)
+
+### DISCLAIMER: 
+This content is my personal interpretation of IFC documentation, with no affiliation to buildingSMART.
