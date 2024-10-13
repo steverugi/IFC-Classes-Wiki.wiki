@@ -1,6 +1,6 @@
 # IFC 4x3 Classes Overview
 
-Welcome to the IFC Classes Wiki! It was created and being maintained with the intention to create a easier reading experience for beginners approaching the openBIM world for the first time.
+Welcome to the IFC Classes Wiki! It was created and being maintained with the intention to offer a easier reading experience for beginners approaching the openBIM world for the first time.
 
 **Each link in the side bar on the right >>** navigates to the corresponding page.
 Its content is purposely limited to offering a quick introduction to beginner users in addition to providing examples on how to implement it in the Blender© Bonsai add-on to author BIM model in IFC standard.
