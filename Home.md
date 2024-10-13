@@ -4,6 +4,8 @@ Welcome to the IFC Classes Wiki! with the intention to create a easier reading e
 
 Each link below navigates to the corresponding class description page.
 
+*... THIS IS A WORK IN PROGRESS PAGE ...*
+
 ## Building Elements
 
 - [6.1.3.41 IfcWall](6_1_3_41_IfcWall)
@@ -17,7 +19,7 @@ Each link below navigates to the corresponding class description page.
 - [5.4.3.2 IfcBuilding](5_4_3_2_IfcBuilding)
 - [5.4.3.4 IfcBuildingStorey](5_4_3_4_IfcBuildingStorey)
 
-*... Add more classes based on their categories ...*
+
 
 ## Resources
 
