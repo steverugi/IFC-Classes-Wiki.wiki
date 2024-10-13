@@ -6,6 +6,7 @@
   - [IfcWall](6_1_3_41_IfcWall)
   - [IfcBeam](6_1_3_12_IfcBeam)
   - [IfcColumn](6_1_3_14_IfcColumn)
+  - [IfcSlab](6_1_3_35_IfcSlab)
 
 ---
 
