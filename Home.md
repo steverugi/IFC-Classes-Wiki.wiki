@@ -9,7 +9,7 @@ Its content is purposely limited to offering a quick introduction to beginner us
 
 ## Building Elements
 
-In this [page](6_1_3_41_IfcWall) you can find elements listed by their class like IfcWall, IfcBeam, etc.
+In this [page](Building_Elements) you can find elements listed by their class like IfcWall, IfcBeam, etc.
 
 
 ## Spatial Elements
