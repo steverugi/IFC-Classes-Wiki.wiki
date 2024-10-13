@@ -44,4 +44,7 @@ An IfcBeam is typically a horizontal, or nearly horizontal, structural member th
 A typical use case for `IfcBeam` ....
 
 
-[Official IFC Documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcBeam.htm)This content is my personal interpretation of IFC documentation, with no affiliation to buildingSMART.
+[Official IFC Documentation](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcBeam.htm)
+
+### DISCLAIMER: 
+This content is my personal interpretation of IFC documentation, with no affiliation to buildingSMART.
