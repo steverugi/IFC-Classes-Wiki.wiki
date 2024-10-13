@@ -9,7 +9,7 @@ Its content is purposely limited to a quick introduction to beginner users in ad
 
 ## Building Elements
 
-In this [page](Building_Elements) you can find elements listed by their class like IfcWall, IfcBeam, etc. 
+In this [page](Building_Elements) you can find common elements listed by their class like IfcWall, IfcBeam, etc. to start creating a BIM model from scratch.
 
 
 ## Spatial Elements
