@@ -14,7 +14,7 @@ In this [page](Building_Elements) you can find elements listed by their class li
 
 ## Spatial Elements
 
-Main spatial elements like IfcSite, IfcBUilding, etc.
+In this [page](Spatial_Elements) you can find detailes related to IfcSite, IfcBUilding, etc.
 
 
 ## Resources
