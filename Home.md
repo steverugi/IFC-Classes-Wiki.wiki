@@ -15,16 +15,15 @@ In this page you can find elements listed by their class like IfcWall, IfcBeam, 
 
 Main spatial elements like IfcSite, IfcBUilding, etc.
 
-## License and Attribution
-
-Blender© is a registered trademark of Blender Foundation. This project is not affiliated with or endorsed by Blender or Blender Foundation.
-
-
-
 
 ## Resources
 
 - *to be developed*
+
+
+## License and Attribution
+
+Blender© is a registered trademark of Blender Foundation. This project is not affiliated with or endorsed by Blender or Blender Foundation.
 
 ## Disclaimer
 
