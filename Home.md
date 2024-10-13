@@ -1,6 +1,6 @@
 # IFC Classes Overview
 
-Welcome to the IFC Classes Wiki! This page provides a categorized list of IFC classes following their original numbering as per buildingSMART's official documentation.
+Welcome to the IFC Classes Wiki! with the intention to create a easier reading experience for beginners 
 
 Each link below navigates to the corresponding class description page.
 
@@ -23,4 +23,7 @@ Each link below navigates to the corresponding class description page.
 
 - *to be developed*
 
+## Disclaimer
+
+This Wiki is my personal interpretation of the original IFC documentation provided by buildingSMART. I am not affiliated with or officially representing buildingSMART. For official documentation, please refer to [buildingSMART's official website](https://www.buildingsmart.org/).
 
