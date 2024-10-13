@@ -1,4 +1,4 @@
-# 6.1.3.12 IfcBeam
+# 6.1.3.1 IfcBeam
 
 ## Overview
 An IfcBeam is typically a horizontal, or nearly horizontal, structural member that is capable of withstanding load primarily by resisting bending and transfer it to the connected elements.
