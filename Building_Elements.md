@@ -7,6 +7,10 @@
   - [IfcBeam](6_1_3_12_IfcBeam)
   - [IfcColumn](6_1_3_14_IfcColumn)
   - [IfcSlab](6_1_3_35_IfcSlab)
+  - [IfcDoor](6_1_3_35_IfcDoor)
+  - [IfcWindow](6_1_3_35_IfcWindow)
+  - [IfcStair](6_1_3_35_IfcStair)
+  - [IfcCovering](6_1_3_35_IfcCovering)
 
 ---
 
