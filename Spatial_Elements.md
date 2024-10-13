@@ -7,7 +7,7 @@
   - [IfcSite](5_4_3_1_IfcSite)
   - [IfcBuilding](5_4_3_2_IfcBuilding)
   - [IfcBuildingStorey](5_4_3_4_IfcBuildingStorey)
-
+  - [IfcSpace](5_4_3_64_IfcSpace)
 
 ---
 
