@@ -9,12 +9,12 @@ Its content is purposely limited to a quick introduction to beginner users in ad
 
 ## Building Elements
 
-In this [page](Building_Elements) you can find elements listed by their class like IfcWall, IfcBeam, etc.
+In this [page](Building_Elements) you can find elements listed by their class like IfcWall, IfcBeam, etc. 
 
 
 ## Spatial Elements
 
-In this [page](Spatial_Elements) you can find detailes related to IfcSite, IfcBuilding, etc.
+In this [page](Spatial_Elements) you can find detailes related to spatial elements where building elements are located. They roughly work in a container-into-container structure, starting from IfcProject down to IfcSite > IfcBuilding > IfcBuildingStorey
 
 
 ## Resources
