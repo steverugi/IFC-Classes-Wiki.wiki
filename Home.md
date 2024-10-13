@@ -1,4 +1,4 @@
-# IFC Classes Overview
+# IFC 4x3 Classes Overview
 
 Welcome to the IFC Classes Wiki! It was created and being maintained with the intention to create a easier reading experience for beginners approaching the openBIM world for the first time.
 
