@@ -1,8 +1,9 @@
 # IFC Classes Overview
 
-Welcome to the IFC Classes Wiki! with the intention to create a easier reading experience for beginners 
+Welcome to the IFC Classes Wiki! It was created and being maintained with the intention to create a easier reading experience for beginners approaching the openBIM world for the first time.
 
-Each link in the side bar navigates to the corresponding page, its content is purposely limited to offering an introduction to beginner users in addition to providing examples on how to implement it in the Blender(c) Bonsai add-on to author BIM model in IFC standard.
+Each link in the side bar navigates to the corresponding pag.
+Its content is purposely limited to offering an introduction to beginner users in addition to providing examples on how to implement it in the Blender© Bonsai add-on to author BIM model in IFC standard.
 
 *... THIS IS A WORK IN PROGRESS PAGE! ...*
 
