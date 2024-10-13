@@ -2,22 +2,18 @@
 
 Welcome to the IFC Classes Wiki! with the intention to create a easier reading experience for beginners 
 
-Each link below navigates to the corresponding class description page.
+Each link in the side bar navigates to the corresponding page, its content is purposely limited to offering an introduction to beginner users in addition to providing examples on how to implement it in the Blender(c) Bonsai add-on to author BIM model in IFC standard.
 
-*... THIS IS A WORK IN PROGRESS PAGE ...*
+*... THIS IS A WORK IN PROGRESS PAGE! ...*
 
 ## Building Elements
 
-- [6.1.3.41 IfcWall](6_1_3_41_IfcWall)
-- [6.1.3.12 IfcBeam](6_1_3_12_IfcBeam)
-- [6.1.3.14 IfcColumn](6_1_3_14_IfcColumn)
-- [6.1.3.23 IfcDoor](6_1_3_23_IfcDoor)
+In this page you can find elements listed by their class like IfcWall, IfcBeam, etc.
+
 
 ## Spatial Elements
 
-- [5.4.3.1 IfcSite](5_4_3_1_IfcSite)
-- [5.4.3.2 IfcBuilding](5_4_3_2_IfcBuilding)
-- [5.4.3.4 IfcBuildingStorey](5_4_3_4_IfcBuildingStorey)
+Main spatial elements like IfcSite, IfcBUilding, etc.
 
 
 
