@@ -4,7 +4,7 @@
 - [Home](Home)
 - **Building Elements**
   - [IfcWall](6_1_3_41_IfcWall)
-  - [IfcBeam](6_1_3_1_IfcBeam)
+  - [IfcBeam](6_1_3_12_IfcBeam)
   - [IfcColumn](6_1_3_14_IfcColumn)
   - [IfcSlab](6_1_3_35_IfcSlab)
   - [IfcDoor](6_1_3_16_IfcDoor)
