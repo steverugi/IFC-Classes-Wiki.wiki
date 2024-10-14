@@ -1,4 +1,12 @@
-# IFC Classes Wiki
+# Building Elements
+They are the _bricks_ to start modeling a project, whereas Spatial Elements define _where_, Building Elements are the _what_ component.
+
+Modeling them varies from type to type, for instance:
+- a wall is defined by its manually defined start and end points for its length, and settings for its height and thickness
+- a column by its profile and manually input of bottom start point and top end point.
+- a door or window typically use a _parametric_ type, which is a ready available template that can be adjusted in its dimensions using its settings.
+
+The plan is to have in each element's page a practical example to illustrate the procedure in Bonsai so to ensure a better understanding of the topic.
 
 ## Categories
 - [Home](Home)
